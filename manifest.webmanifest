@@ -1,0 +1,17 @@
+{
+  "name": "POCKET — Personal Finance",
+  "short_name": "POCKET",
+  "description": "A calm, beautifully simple personal finance tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#08120e",
+  "theme_color": "#0b1712",
+  "icons": [
+    {"src":"./icons/pocket-icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/pocket-icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./icons/pocket-icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
